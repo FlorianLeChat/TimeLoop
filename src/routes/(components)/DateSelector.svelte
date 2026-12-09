@@ -79,7 +79,7 @@
 
     {#if selectedDate}
         {@const regionData = Object.keys( events ).find( ( region ) =>
-            events[ region ].some( ( item ) => item.date === selectedDate ))}
+            events[ region ].some( ( item ) => item.date === selectedDate ) )}
         {@const eventData = events[ regionData ?? "" ]?.find(
             ( item ) => item.date === selectedDate
         )}
