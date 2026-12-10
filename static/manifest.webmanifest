@@ -1,7 +1,8 @@
 {
     "name": "TimeLoop",
+    "scope": "./",
     "display": "standalone",
-    "start_url": "/",
+    "start_url": "./",
     "short_name": "TimeLoop",
     "description": "⏳ A countdown website for future or past dates, ensuring you never forget how time flies.",
     "theme_color": "#0b0809",
